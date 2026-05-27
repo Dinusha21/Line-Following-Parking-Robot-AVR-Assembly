@@ -1,4 +1,4 @@
-# 🚗 Autonomous Line Following & Parking Robot (AVR Assembly)
+#  Autonomous Line Following & Parking Robot (AVR Assembly)
 
 ## Overview
 
