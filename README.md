@@ -65,5 +65,4 @@ The robot performs the following parking routine:
 ## Course Information
 
 **Module:** IE3064 – Embedded Systems Design  
-**Degree:** Bachelor of Computer Systems Engineering  
 **Institution:** Sri Lanka Institute of Information Technology (SLIIT)
